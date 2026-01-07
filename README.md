@@ -111,3 +111,119 @@ npm run lint
 ## 授權
 
 本專案僅供學習與教學使用。
+
+---
+
+# To-Do List Web Application
+
+A clean and user-friendly frontend-only To-Do List web application built with React + TypeScript + Vite.
+
+## Application Preview
+
+![To-Do List Initial Screen](to-do-list.png)
+
+## Features
+
+- ✅ Add to-do items (with title and description)
+- ✅ Expand/collapse to-do item descriptions
+- ✅ Mark items as completed
+- ✅ Delete to-do items
+- ✅ Input validation (title cannot be empty)
+- ✅ Pure frontend implementation with in-memory data storage
+- ✅ Clean and beautiful UI design (beige background, rounded cards, red delete button)
+
+## Quick Start
+
+### Prerequisites
+
+- Node.js (version 16 or higher recommended)
+- npm or yarn
+
+### Installation Steps
+
+1. **Clone or download this project**
+   ```bash
+   git clone <repository-url>
+   cd Web-Programming-Course-To-Do-List
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**
+   
+   After the development server starts, open the displayed local URL in your browser (usually `http://localhost:5173`)
+
+### How to Use
+
+1. Enter the to-do item title in the "New To-Do" input field
+2. Enter a detailed description in the "description" text area (optional)
+3. Click the **add** button to add the to-do item
+4. Click on any to-do item row to expand/collapse its description
+5. Check the checkbox on the left to mark the completion status
+6. Click the red **delete** button on the right to remove the to-do item
+
+## Project Structure
+
+```
+Web-Programming-Course-To-Do-List/
+├── src/
+│   ├── App.tsx          # Main application logic
+│   ├── App.css          # Application styles
+│   ├── main.tsx         # Application entry point
+│   └── assets/          # Static resources
+├── public/              # Public resources
+├── index.html           # HTML template
+├── package.json         # Project configuration and dependencies
+├── vite.config.ts       # Vite configuration
+├── tsconfig.json        # TypeScript configuration
+└── prompt.md            # Development prompt document
+```
+
+## Development Information
+
+### Development Time
+- **Actual Development Time**: Approximately 1~1.5 hours
+
+### Prompt Generation Method
+The development prompt for this project (see [prompt.md](prompt.md)) was converted through **ChatGPT 5.2** from the following original requirements:
+
+> This is a frontend-only web application To-Do List initial screen
+> * First row is the title "To-Do List"
+> * Second row has a text input box and a button to add to-do items (displaying "add"). Before user input, the text input box displays the default English text "New To-Do"
+> * Third row is for the to-do item description content. Before user input, it displays the default English text "description"
+> * Fourth row and below show the to-do items added after clicking the "add" button. Each row only displays the title. When users click on a to-do item row, an extended area with a very light gray background (to distinguish from the added to-do items) will pop up below showing the description content. Each row has a checkbox on the far left for users to check. When users check it and click delete, the to-do item can be removed.
+
+Through AI assistance, simple functional descriptions were transformed into detailed technical specification documents, greatly improving development efficiency.
+
+## Tech Stack
+
+- **Frontend Framework**: React 18
+- **Language**: TypeScript
+- **Build Tool**: Vite
+- **Styling**: CSS (Native)
+- **Linting**: ESLint
+
+## Other Commands
+
+```bash
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+
+# Run ESLint check
+npm run lint
+```
+
+## License
+
+This project is for learning and educational purposes only.
