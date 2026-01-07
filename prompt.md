@@ -1,6 +1,6 @@
 你是一位前端工程師，請實作一個「純前端」To-Do List 網頁應用程式（無後端）。
 
-技術限制
+#技術限制
 
 純前端即可（可用 React/Vite 或原生 HTML/CSS/JS；但請在專案內能直接 npm install + npm run dev 啟動）
 
@@ -8,7 +8,7 @@
 
 資料僅存在記憶體即可（可選配 localStorage 持久化，但不要阻礙基本功能）
 
-UI/版面需求（以附圖風格為準）
+#UI/版面需求（以附圖風格為準）
 
 頁面背景：偏米色/淡奶油色；主要內容置中
 
@@ -32,7 +32,7 @@ placeholder：“description”
 
 delete 按鈕文字固定顯示：“delete”
 
-互動/行為規格（請照這些「判定標準」做）
+#互動/行為規格（請照這些「判定標準」做）
 
 新增
 
@@ -80,13 +80,13 @@ checkbox 可切換完成/未完成狀態
 
 點 checkbox 不應觸發展開/收合
 
-資料結構建議（可改，但要等效）
+#資料結構建議（可改，但要等效）
 
 Todo: { id, title, description, completed }
 
 UI state: expandedTodoId（控制展開哪一筆）
 
-交付內容
+#交付內容
 
 提供可跑的專案（含 package.json）
 
